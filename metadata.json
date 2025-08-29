@@ -1,0 +1,7 @@
+{
+  "name": "VinUS Pro",
+  "description": "VinUS Pro: Clarity in Every VIN. Get comprehensive U.S. vehicle history reports. Decode VINs, check for title brands, accidents, recalls, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
